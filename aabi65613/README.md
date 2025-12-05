@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="github_banner.png" alt="Avishek - Web Development Enthusiast | Cloud & AI Learner">
+</p>
+
 # 👋 Hey, I'm Avishek  
 💻 Web Development Enthusiast | ☁️ Cloud & AI Learner  
 🚀 Mechanical Engineering Student (Diploma)
